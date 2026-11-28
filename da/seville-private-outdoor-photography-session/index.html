@@ -165,9 +165,10 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
      Paseo Marítimo beach shot (/assets/hero-beach.jpg, DLR-chosen 2026-09-04), under a warm autumn
      overlay so the white type stays legible. */
   .fallhero{position:relative;overflow:hidden;background:#123B47;color:#fff;min-height:calc(100svh - 112px);display:flex;align-items:center}
-  /* A warm scrim only on the LEFT (behind the text) that fades to fully clear so the beach photo shows.
-     NOT a flat orange blanket. The autumn cue comes from the golden photo + the warm-gold eyebrow. */
-  .fallhero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(58,26,8,.82) 0%,rgba(58,26,8,.55) 34%,rgba(58,26,8,.12) 62%,rgba(58,26,8,0) 82%);z-index:1}
+  /* Clean image look (mirrors Madrid T&M, DLR 2026-11-28): the warm-brown Fall-Promotion wash is GONE.
+     Only a soft neutral gradient at the very bottom, so the photo shows true while the centered caption
+     stays legible. */
+  .fallhero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,38,0) 42%,rgba(10,28,38,.60) 100%);z-index:1}
   .fallhero-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:66px 0 72px 10px}
   .fallhero-eye{font:800 11px/1 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FFC77A;text-shadow:0 1px 6px rgba(0,0,0,.55)}
   .fallhero-h{font-family:'Anton','Arial Narrow',sans-serif;font-weight:400;font-size:36px;line-height:1.1;letter-spacing:.4px;margin:0;max-width:820px;text-shadow:0 2px 16px rgba(0,0,0,.6)}
@@ -179,14 +180,15 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   .fh-imgs{position:absolute;inset:0;z-index:0}
   .fh-l{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity .5s}
   .fh-l.on{opacity:1}
-  /* Food hero slide only: tour title + clickable Book pill (DLR 2026-11-22) */
-  .fh-cap{position:absolute;left:0;right:0;bottom:58px;z-index:3;display:none;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:0 18px;text-decoration:none}
-  /* Dark scrim behind the caption so white text stays readable over any photo (DLR 2026-11-22) */
-  .fh-cap::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(940px,98%);height:240%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,20,30,.80) 0%,rgba(8,20,30,.56) 42%,rgba(8,20,30,0) 72%)}
-  .fh-cap b{color:#fff;font:700 clamp(19px,3.4vw,32px)/1.18 Inter,Arial,sans-serif;text-shadow:0 2px 16px rgba(0,0,0,.72);max-width:780px}
-  .fh-cap .fh-book{display:inline-block;background:#E8662A;color:#fff;font:700 15px/1 Inter,Arial,sans-serif;padding:14px 32px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+  /* Per-slide hero caption — Madrid T&M style: tour title + one-line blurb + Book pill (DLR 2026-11-28) */
+  .fh-cap{position:absolute;left:0;right:0;bottom:58px;z-index:3;display:none;flex-direction:column;align-items:center;gap:11px;text-align:center;padding:0 18px}
+  /* Dark scrim behind the caption so white text stays readable over any photo */
+  .fh-cap::before{content:"";position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(940px,98%);height:260%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,rgba(8,20,30,.78) 0%,rgba(8,20,30,.52) 44%,rgba(8,20,30,0) 74%)}
+  .fh-cap-t{margin:0;color:#fff;font-family:'Anton','Arial Narrow',sans-serif;font-weight:400;letter-spacing:.4px;font-size:clamp(26px,4.2vw,42px);line-height:1.06;text-shadow:0 2px 18px rgba(0,0,0,.72);max-width:900px}
+  .fh-cap-p{margin:0;color:#fff;font:600 clamp(14px,1.7vw,17px)/1.45 Inter,Arial,sans-serif;text-shadow:0 1px 14px rgba(0,0,0,.72);max-width:680px}
+  .fh-cap .fh-book{display:inline-block;margin-top:3px;background:#E8662A;color:#fff;font:700 15px/1 Inter,Arial,sans-serif;padding:14px 32px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.35);text-decoration:none}
   .fh-cap.show{display:flex}
-  @media(max-width:600px){.fh-cap{bottom:48px;gap:11px}.fh-cap .fh-book{padding:12px 26px}}
+  @media(max-width:600px){.fh-cap{bottom:48px;gap:9px}.fh-cap .fh-book{padding:12px 26px}}
   .fh-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;background:rgba(20,58,78,.42);border:1px solid rgba(255,255,255,.6);color:#fff;font:400 26px/1 Georgia,serif;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .15s}
   .fh-nav:hover{background:rgba(20,58,78,.72)}
   .fh-prev{left:16px}.fh-next{right:16px}
