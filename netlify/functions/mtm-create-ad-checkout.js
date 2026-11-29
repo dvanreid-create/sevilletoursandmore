@@ -159,7 +159,11 @@ exports.handler = async (event) => {
 
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
-      payment_method_types: ["card"],
+      // payment_method_types intentionally omitted (DLR 2026-11-29): Stripe REJECTS payment_method_types
+      // on accounts with Managed Payments enabled (the default on new clone accounts, e.g. Barcelona
+      // acct_1Uh8rG) — "Unsupported parameter: payment_method_types. Managed Payments ... handles this
+      // parameter for you." Omitting it lets Stripe use each account's Dashboard-enabled methods, which
+      // works on Managed-Payments AND classic accounts alike (same root cause as the custom_text removal).
       customer_email: email || undefined,
       line_items: [{
         quantity: 1,
