@@ -104,7 +104,7 @@ document.getElementById('f').addEventListener('submit',async function(e){
     if(d.url){location.href=d.url;return;}
     if(d.waitlisted){box.className='msg ok';box.textContent='That category is currently full (3 sponsors). We’ve added you to the waitlist and will email you the moment a slot opens.';btn.disabled=false;btn.textContent='Continue to secure payment →';return;}
     throw new Error(d.error||'error');
-  }catch(err){box.className='msg err';box.textContent='Something went wrong starting checkout. Please try again or email sofia@sevilletoursandmore.com.';btn.disabled=false;btn.textContent='Continue to secure payment →';}
+  }catch(err){box.className='msg err';box.textContent='Something went wrong starting checkout. Please try again or email hello@sevilletoursandmore.com.';btn.disabled=false;btn.textContent='Continue to secure payment →';}
 });
 </script>
 </body>

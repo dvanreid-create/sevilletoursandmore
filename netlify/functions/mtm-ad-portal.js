@@ -213,7 +213,7 @@ function dashboard(lang, t, row) {
       "<div id=\"em\" style=\"display:none;margin-top:10px;font-size:13px;border-radius:9px;padding:10px\"></div>" +
       "<p style=\"font-size:11px;color:#9aa7b0;margin-top:8px\">" + e.e_note + "</p>" +
     "</form>" +
-    "<p style=\"margin-top:8px;text-align:center\"><a href=\"mailto:sofia@sevilletoursandmore.com?subject=" + encodeURIComponent("Manage or cancel my Seville Tours & More sponsorship") + "\">" + e.e_bill + "</a></p>" +
+    "<p style=\"margin-top:8px;text-align:center\"><a href=\"mailto:hello@sevilletoursandmore.com?subject=" + encodeURIComponent("Manage or cancel my Seville Tours & More sponsorship") + "\">" + e.e_bill + "</a></p>" +
     "<p style=\"text-align:center\"><a href=\"" + SITE + "/advertise/?lang=" + lang + "\">" + tr.back + "</a></p>" +
     "<script src=\"https://challenges.cloudflare.com/turnstile/v0/api.js\" async defer></script>" +
     "<script>(function(){" +

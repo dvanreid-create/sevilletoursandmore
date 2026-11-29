@@ -170,7 +170,9 @@ exports.handler = async (event) => {
         }
       }],
       metadata: { table: "mtm", record: rec.id, category: catValue, tier: cat.tier, months: String(months), portalToken: portalToken },
-      custom_text: { after_submit: { message: "Manage or cancel your listing anytime: " + manageUrl } },
+      // custom_text removed (DLR 2026-11-29): Stripe rejects custom_text on accounts with Managed Payments
+      // enabled (the default on new clone accounts, e.g. Barcelona) — "custom_text cannot be used with
+      // Managed Payments". The manage/cancel link is still delivered to the sponsor by email + the portal.
       success_url: SITE + "/advertise/?ok=1",
       cancel_url: SITE + "/advertise/?cancelled=1"
     });
