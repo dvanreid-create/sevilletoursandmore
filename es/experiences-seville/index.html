@@ -1010,6 +1010,19 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
  window.addEventListener('load',function(){ setTimeout(sync,60); });
  setTimeout(sync,400);
  sync();
+ // Transport deep-link: /transportation-<city>/#grid otherwise lands the grid BEHIND the tall sticky
+ // rail (CSS scroll-margin is far smaller than the rail). Re-scroll to the "Everything to do" heading,
+ // offset by the rail's real height, so it lands just below the pinned rail — a clean, identical landing
+ // across all 5 sites and all widths. (DLR 2026-12-07)
+ function mtmHashLand(){
+   if((location.hash||'')!=='#grid') return;
+   var target=document.getElementById('ttd-top')||document.getElementById('everything')||document.getElementById('grid');
+   if(!target) return;
+   var off=(rail?Math.round(rail.getBoundingClientRect().height):0)+14;
+   var y=target.getBoundingClientRect().top+(window.pageYOffset||window.scrollY||0)-off;
+   window.scrollTo({top:y<0?0:y,behavior:'auto'});
+ }
+ if((location.hash||'')==='#grid'){ [120,350,650,1000].forEach(function(ms){setTimeout(mtmHashLand,ms);}); window.addEventListener('load',function(){setTimeout(mtmHashLand,150);}); }
 })();
 </script>
 
