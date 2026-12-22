@@ -457,7 +457,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   .card .cband span{color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;cursor:pointer;white-space:nowrap}
   .card .cband span:hover{text-decoration:underline}
   /* ---- The Velvet Rope: premium dark "jewel" cards (distinct from the standard grid) ---- */
-  .tvr-eye{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin:2px 0 0}
+  .tvr-eye{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin:2px 0 18px}
   .tvr-rule{height:1px;max-width:200px;margin:16px 0 2px;background:linear-gradient(90deg,var(--gold),rgba(198,161,91,0))}
   .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:22px;padding:8px 0 6px}
   .vcard{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,#123240,#0b222d);border:1px solid rgba(198,161,91,.30);border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(9,24,32,.34);transition:transform .18s,box-shadow .18s,border-color .18s;text-decoration:none}
@@ -665,9 +665,10 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   /* Velvet Rope red — DLR-chosen to match the rope in the hero image (sampled rope pixel). */
   .tnav-tvr,.tnav-tvr:hover{color:#96000a}
   .tnav-tvr.on{color:#96000a;background:#f6e7e8}
-  .tvr-h1{margin:4px 0 12px;line-height:0}
-  .tvr-rope{display:block;width:min(220px,52%);height:auto}
-  @media(max-width:600px){.tvr-rope{width:min(240px,66%);margin:0 auto}}
+  .tvr-h1{display:flex;align-items:center;gap:16px;margin:6px 0 14px;line-height:1.15}
+  .tvr-rope{display:block;width:96px;height:auto;flex:none}
+  .tvr-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:44px;line-height:1.15;letter-spacing:-.015em;color:#fff;max-width:560px}
+  @media(max-width:600px){.tvr-h1{gap:10px}.tvr-rope{width:52px}.tvr-title{font-size:30px;line-height:1.2;letter-spacing:-.01em;max-width:100%}}
   /* ---- hotels: area hero, area cards, hotel cards ---- */
   .hhero{position:relative;overflow:hidden}
   .hhero::before{content:"";position:absolute;inset:0;background-image:var(--hbg);background-size:cover;background-position:center;opacity:.28;z-index:0}
@@ -842,8 +843,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')hide();});
 </div></header><nav class="topnav" aria-label="Site sections"><div class="wrap tnav-in"><a class="tnav-i" href="/no/">Tours &amp; More</a><a class="tnav-i" href="/no/bingo/">Forbrukssøk</a><a class="tnav-i" href="/no/hotels/">50 beste hoteller</a><a class="tnav-i on tnav-tvr" href="/no/the-velvet-rope/">Premium-tilbud</a><a class="tnav-i" href="/no/grab-and-go/">Grab &amp; Go</a><a class="tnav-i tnav-deal" href="/no/last-minute-deals/">Hotell siste liten<span class=fire><svg viewBox='0 0 32 32' aria-hidden='true' focusable='false'><defs><linearGradient id='flg' x1='16' y1='31' x2='16' y2='2' gradientUnits='userSpaceOnUse'><stop offset='0' stop-color='#E23A0E'/><stop offset='.45' stop-color='#FB6A0A'/><stop offset='.8' stop-color='#FFA318'/><stop offset='1' stop-color='#FFD23D'/></linearGradient><linearGradient id='flc' x1='16' y1='30' x2='16' y2='12' gradientUnits='userSpaceOnUse'><stop offset='0' stop-color='#FFB01F'/><stop offset='1' stop-color='#FFE96B'/></linearGradient></defs><path fill='url(#flg)' d='M17.4 1.6c1.7 3.9-.4 6.6-2.4 8.9-1.9 2.2-4.6 4.6-4.6 8.6a8.2 8.2 0 0 0 16.4 0c0-3.4-1.7-6-3.4-8.4-.6 1.9-1.9 2.8-3.3 2.6 1.6-3.9.8-8.3-2.7-11.7z'/><path fill='url(#flc)' d='M18 29.4a4.3 4.3 0 0 1-4.3-4.3c0-2 1.3-3.5 2.4-5 .5 1.2 1.3 1.9 2.4 1.9 1.7 0 2.7-1.4 3-2.7 1 1.4 1.8 2.9 1.8 4.8a4.3 4.3 0 0 1-4.3 4.3z'/></svg></span></a><a class="tnav-i" href="/no/guides/">Uunnværlige reiseguider</a><a class="tnav-i" href="/no/before-you-go/">Før du reiser</a></div></nav><script>(function(){try{var n=document.currentScript.previousElementSibling.querySelector(".tnav-in");if(!n)return;var it=n.querySelectorAll(".tnav-i");if(window.innerWidth>=700){var fs=14;while(fs>11.5&&n.scrollWidth>n.clientWidth+1){fs-=0.5;for(var i=0;i<it.length;i++)it[i].style.fontSize=fs+"px";}}var a=n.querySelector(".tnav-i.on");if(a&&n.scrollWidth>n.clientWidth+2){var nr=n.getBoundingClientRect(),ar=a.getBoundingClientRect();n.scrollLeft+=(ar.left-nr.left)-(nr.width-ar.width)/2;}var tn=n.parentElement;function _te(){var more=n.scrollWidth-n.clientWidth>4,end=n.scrollLeft>=(n.scrollWidth-n.clientWidth-4);tn.classList.toggle("tnav-end",(!more)||end);}n.addEventListener("scroll",_te,{passive:true});window.addEventListener("resize",_te);_te();setTimeout(_te,350);}catch(e){}})();</script>
 <div class="hero"><div class="wrap">
   <nav class="crumb"><a href="/no/">Hjem</a><span class="csep">›</span><span>The Velvet Rope</span></nav>
-  <h1 class="tvr-h1"><img class="tvr-rope" src="/assets/velvet-rope.png" alt="The Velvet Rope" width="620" height="416"></h1>
   <div class="tvr-eye">Private og eksklusive opplevelser i Sevilla</div>
+  <h1 class="tvr-h1"><img class="tvr-rope" src="/assets/velvet-rope.png?v=gold1" alt="" aria-hidden="true" width="620" height="416"><span class="tvr-title">The Velvet Rope: Bespoke Seville &amp; Andalusia</span></h1>
   <p class="hero-sub">Blant disse premiumopplevelsene oppdager du nye og bemerkelsesverdige innslag som gir en ekte, rolig forbindelse til Sevilla – en privat villa, en eksklusiv smaking, de store severdighetene uten folkemengdene, din egen private guide, en kjellerlunsj med vinmakeren.</p>
   <div class="tins-hero"><a class="tins-link on-dark" href="https://sevilletoursandmore.com/no/travel-insurance/"><span class="tins-link-eye">Reiseforsikring</span><span class="tins-link-h">Forsikre reisen før du drar</span></a></div>
   <div class="tvr-rule"></div>

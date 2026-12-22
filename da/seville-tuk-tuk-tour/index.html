@@ -457,7 +457,7 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   .card .cband span{color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.4px;text-transform:uppercase;cursor:pointer;white-space:nowrap}
   .card .cband span:hover{text-decoration:underline}
   /* ---- The Velvet Rope: premium dark "jewel" cards (distinct from the standard grid) ---- */
-  .tvr-eye{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin:2px 0 0}
+  .tvr-eye{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin:2px 0 18px}
   .tvr-rule{height:1px;max-width:200px;margin:16px 0 2px;background:linear-gradient(90deg,var(--gold),rgba(198,161,91,0))}
   .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:22px;padding:8px 0 6px}
   .vcard{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,#123240,#0b222d);border:1px solid rgba(198,161,91,.30);border-radius:16px;overflow:hidden;box-shadow:0 14px 34px rgba(9,24,32,.34);transition:transform .18s,box-shadow .18s,border-color .18s;text-decoration:none}
@@ -665,9 +665,10 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   /* Velvet Rope red — DLR-chosen to match the rope in the hero image (sampled rope pixel). */
   .tnav-tvr,.tnav-tvr:hover{color:#96000a}
   .tnav-tvr.on{color:#96000a;background:#f6e7e8}
-  .tvr-h1{margin:4px 0 12px;line-height:0}
-  .tvr-rope{display:block;width:min(220px,52%);height:auto}
-  @media(max-width:600px){.tvr-rope{width:min(240px,66%);margin:0 auto}}
+  .tvr-h1{display:flex;align-items:center;gap:16px;margin:6px 0 14px;line-height:1.15}
+  .tvr-rope{display:block;width:96px;height:auto;flex:none}
+  .tvr-title{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:44px;line-height:1.15;letter-spacing:-.015em;color:#fff;max-width:560px}
+  @media(max-width:600px){.tvr-h1{gap:10px}.tvr-rope{width:52px}.tvr-title{font-size:30px;line-height:1.2;letter-spacing:-.01em;max-width:100%}}
   /* ---- hotels: area hero, area cards, hotel cards ---- */
   .hhero{position:relative;overflow:hidden}
   .hhero::before{content:"";position:absolute;inset:0;background-image:var(--hbg);background-size:cover;background-position:center;opacity:.28;z-index:0}
