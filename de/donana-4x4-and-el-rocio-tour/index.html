@@ -183,8 +183,8 @@ if(document.readyState!=='loading')init();else document.addEventListener('DOMCon
   .fallhero-tag{font-family:'Anton','Arial Narrow',sans-serif;font-weight:400;font-size:30px;line-height:1.22;letter-spacing:.5px;color:#fff;max-width:920px;margin:0;text-shadow:0 2px 16px rgba(0,0,0,.6)}
   /* Size the image band to the viewport so TI bar + header + hero + caption fit above the fold (no scroll).
      285px ~= the travel-insurance bar + masthead + nav + the caption strip below. Capped at 1040 wide. */
-  .fh-imgs{position:relative;width:100%;max-width:1180px;margin:0 auto;aspect-ratio:16/9;max-height:calc(100svh - 285px);overflow:hidden;z-index:0}
-  .fh-l{position:absolute;inset:0;background-size:cover;background-position:center 22%;background-repeat:no-repeat;opacity:0;transition:opacity .5s}
+  .fh-imgs{position:relative;width:100%;max-width:1180px;margin:0 auto;aspect-ratio:16/9;overflow:hidden;z-index:0}
+  .fh-l{position:absolute;inset:0;background-size:cover;background-position:center center;background-repeat:no-repeat;opacity:0;transition:opacity .5s}
   .fh-l.on{opacity:1}
   /* Per-slide hero caption — Madrid T&M style: tour title + one-line blurb + Book pill (DLR 2026-11-28) */
   /* Caption strip on the cream band BELOW the image. Title (line 1, left) + From-price & Book (inline,
