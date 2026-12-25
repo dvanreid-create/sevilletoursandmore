@@ -49,6 +49,9 @@ const CATS = {
   "sports":    { d:"Sports & Adventure", tier:"Standard" },
   "wellness":  { d:"Wellness & Spa",     tier:"Premium"  },
   "workshops": { d:"Workshops & Classes",tier:"Entry"    },
+  "watersports":   { d:"Water Sports",       tier:"Standard" },
+  "transportation":{ d:"Transportation",     tier:"Entry"    },
+  "theatre":       { d:"Musicals & Theatre", tier:"Standard" },
 };
 const OK_TYPES = { "image/png":1, "image/jpeg":1, "image/jpg":1, "image/svg+xml":1 };
 
